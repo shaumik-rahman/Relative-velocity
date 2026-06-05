@@ -1,0 +1,6 @@
+{
+  "name": "Relative Velocity Simulation",
+  "description": "An interactive simulation to visualize relative velocity vectors between vehicles on intersecting roads with adjustable velocities, vectors, and reference frame toggles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
